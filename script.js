@@ -8,6 +8,21 @@ function getcomputerchoice(){
         return "scissors"
 }
 }
-console.log(getcomputerchoice())
+function getHumanchoice(){
+    let input=prompt("choose one / rock / paper/ scissors")
+    if(input=="rock"){
+        return "rock"
+    }else if(input=="paper"){
+        return "paper"
+    }else if(input=="scissors"){
+        return "scissors"
+    }else{
+        return "enter a valid "
+    }
+
+}
+console.log(getHumanchoice());
+
+
 
 
